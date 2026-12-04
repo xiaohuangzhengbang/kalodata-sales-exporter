@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.env
+build/
+dist/
+*.xlsx
+!/竹制品-各国销量榜-带图-有数据站点.xlsx

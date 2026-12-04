@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kalodata-sales-exporter"
+version = "0.1.0"
+description = "Create country-by-country Excel sales reports from Kalodata data"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = ["openpyxl>=3.1.2,<4", "Pillow>=10"]
+
+[project.scripts]
+kalodata-sales = "kalodata_sales.__main__:main"
+
+[project.urls]
+Repository = "https://github.com/xiaohuangzhengbang/kalodata-sales-exporter"
+
+[tool.setuptools.packages.find]
+include = ["kalodata_sales*"]
